@@ -39,8 +39,8 @@
       <div class="hero-text">
         <p class="eyebrow">Computer vision · Deep learning · Robotics</p>
         <h1>Daryna Datsenko</h1>
-        <p class="lead">Computer vision engineer with an MSc in Artificial Intelligence, building perception
-          and autonomy for ground robots and drones: from training data and models to SLAM and navigation.</p>
+        <p class="lead">Computer vision engineer building perception and autonomy for ground robots and drones,
+          from training data and models to SLAM and navigation.</p>
         <ul class="chips" aria-label="Core tools">
           <li>PyTorch</li><li>OpenCV</li><li>YOLO</li><li>ROS 2</li><li>SLAM</li><li>Nav2</li><li>Gazebo</li><li>ArduPilot</li><li>PX4</li>
         </ul>
@@ -71,15 +71,13 @@
       </figure>
       <div class="about-text">
         <h2>About</h2>
-        <p>I’m a computer vision engineer working on robot perception and autonomy: detection and
+        <p class="about-lead">I’m a computer vision engineer working on robot perception and autonomy: detection and
           segmentation models, state estimation, SLAM and navigation for ground robots and drones.</p>
-        <p>I hold a Master’s degree in Artificial Intelligence from ISEP, the Polytechnic of Porto, with a thesis
-          on <a href="https://recipp.ipp.pt/entities/publication/42895370-848c-4e45-9914-48a905743a71">deep learning for monocular visual odometry</a>. In the SEMFIRE project I worked on the Ranger, an autonomous forestry robot: semantic segmentation to find
-          dry vegetation, and the robot’s navigation and localization.</p>
-        <p>I’m part of the Porto DroneAid community, worked on the navigation stack at the UAV Engineering
-          Bootcamp 2026 at Kyiv Aviation Institute, and have taught robotics to teenagers.</p>
+        <p class="now"><span>Now</span>Building my own autonomous quadcopter: an ArduPilot flight controller, an
+          onboard companion computer and stereo vision for indoor navigation.</p>
         <dl class="facts">
-          <div><dt>Education</dt><dd>MSc Artificial Intelligence, ISEP Porto</dd></div>
+          <div><dt>Education</dt><dd>MSc Artificial Intelligence, ISEP Porto
+            <a class="fact-link" href="https://recipp.ipp.pt/entities/publication/42895370-848c-4e45-9914-48a905743a71">Thesis: deep learning for visual odometry →</a></dd></div>
           <div><dt>Focus</dt><dd>Computer vision, deep learning, robotics</dd></div>
           <div><dt>Platforms</dt><dd>Ground robots, copters, fixed-wing planes</dd></div>
         </dl>
@@ -94,35 +92,39 @@
       <div class="cards">
         <article class="card">
           <h3>Computer vision</h3>
-          <p>I build perception systems that turn camera data into structured information about a scene:
-            2D and 3D object detection, <a href="https://github.com/odarochko/rotated_bounding_boxes">oriented
-            bounding boxes</a>, semantic segmentation, multi-object tracking and monocular depth estimation.
-            I’ve worked with RGB, stereo and thermal imagery, combined several datasets into a single training
-            set, and generated synthetic training data in Blender when real labelled data was scarce.</p>
+          <p class="card-lead">I build perception systems that turn camera data into structured information
+            about a scene.</p>
+          <ul class="tags">
+            <li>2D &amp; 3D object detection</li>
+            <li><a href="https://github.com/odarochko/rotated_bounding_boxes">Oriented bounding boxes</a></li>
+            <li>Semantic segmentation</li><li>Multi-object tracking</li><li>Monocular depth</li>
+            <li>RGB, stereo &amp; thermal</li><li>Merged datasets</li><li>Synthetic data in Blender</li>
+          </ul>
         </article>
         <article class="card">
           <h3>Deep learning</h3>
-          <p>I take models from data to deployment: dataset design and labelling, synthetic data generation,
-            training, evaluation and inference pipelines. I’ve worked with detection architectures such as YOLOX
-            and with deep trackers, and I’ve used reinforcement learning to train drone interception policies in
-            simulation. On the MLOps side, I’ve built training and model management pipelines with Databricks,
-            Delta tables and MLflow.</p>
+          <p class="card-lead">I take models from data to deployment.</p>
+          <ul class="tags">
+            <li>Dataset design &amp; labelling</li><li>Synthetic data</li><li>Training &amp; evaluation</li>
+            <li>Inference pipelines</li><li>YOLOX</li><li>Deep trackers</li>
+            <li>RL for drone interception</li><li>MLOps: Databricks, Delta, MLflow</li>
+          </ul>
         </article>
         <article class="card">
           <h3>Robotics</h3>
-          <p>I work on what lets a robot know where it is and get where it’s going: localization, SLAM, visual
-            odometry, state estimation and navigation. I’ve built full ROS 2 stacks for ground robots, done
-            visual odometry for ArduPilot drones, and tested control and autonomy in simulation with AirSim and
-            ArduPilot SITL. On drones I work with both ArduPilot and PX4. I’m currently building my own
-            autonomous quadcopter with an ArduPilot flight controller, an onboard companion computer and stereo
-            vision for indoor navigation. I’ve worked on ground, aerial and marine platforms.</p>
+          <p class="card-lead">I work on what lets a robot know where it is and get where it’s going.</p>
+          <ul class="tags">
+            <li>Localization</li><li>SLAM</li><li>Visual odometry</li><li>State estimation</li>
+            <li>Navigation</li><li>ROS 2</li><li>ArduPilot &amp; PX4</li><li>AirSim &amp; SITL</li>
+            <li>Ground, aerial &amp; marine</li>
+          </ul>
         </article>
       </div>
       <ul class="chips tools" aria-label="Tools">
-        <li>Python</li><li>PyTorch</li><li>OpenCV</li><li>YOLO</li><li>YOLOX</li><li>ONNX</li>
-        <li>Blender</li><li>MLflow</li><li>Databricks</li><li>ROS 2</li><li>Gazebo</li><li>AirSim</li>
-        <li>RViz</li><li>Nav2</li><li>slam_toolbox</li><li>RTAB-Map</li><li>robot_localization</li>
-        <li>ArduPilot</li><li>PX4</li><li>MAVLink</li><li>Docker</li><li>Linux</li><li>Arduino</li>
+        <li>Python</li><li>PyTorch</li><li>OpenCV</li><li>YOLO</li><li>ONNX</li><li>Blender</li>
+        <li>MLflow</li><li>Databricks</li><li>ROS 2</li><li>Gazebo</li><li>AirSim</li><li>Nav2</li>
+        <li>slam_toolbox</li><li>RTAB-Map</li><li>ArduPilot</li><li>PX4</li><li>MAVLink</li>
+        <li>Docker</li><li>Linux</li>
       </ul>
     </div>
   </section>
@@ -131,39 +133,47 @@
   <section class="section" id="projects">
     <div class="wrap">
       <h2>Projects</h2>
+      <nav class="project-index" aria-label="Project list">
+        <a href="#drone-tracking"><img src="assets/media/drone-tracking.jpg" width="500" height="874" alt="" loading="lazy">
+          <span class="pi-title">Drone detection &amp; tracking</span><span class="pi-sub">Deep learning</span></a>
+        <a href="#semfire"><img src="assets/img/semfire-ranger-field.jpg" width="1184" height="666" alt="" loading="lazy">
+          <span class="pi-title">Forestry robot</span><span class="pi-sub">Segmentation · Localization</span></a>
+        <a href="#drone-vo"><img src="assets/media/drone-vo.jpg" width="1280" height="726" alt="" loading="lazy">
+          <span class="pi-title">Drone visual odometry</span><span class="pi-sub">Computer vision · ArduPilot</span></a>
+        <a href="#robot-world"><img src="assets/img/world-forest.jpg" width="960" height="540" alt="" loading="lazy">
+          <span class="pi-title">Robot world in ROS 2</span><span class="pi-sub">SLAM · Navigation</span></a>
+      </nav>
 
       <!-- uav_tracker -->
-      <article class="project" id="drone-tracking">
-        <header class="project-head">
-          <p class="eyebrow">Deep learning · PyTorch · YOLO · ONNX</p>
-          <h3>Drone detection and tracking</h3>
-          <p class="project-lead">Finding a small drone against sky, branches and power lines, and keeping it
-            under the same ID when it disappears. A YOLO detector starts each track, deep single-object trackers
-            follow it, and I benchmarked 19 trackers on the same drone videos.</p>
+      <article class="project project-split" id="drone-tracking">
+        <div class="split-text">
+          <header class="project-head">
+            <p class="eyebrow">Deep learning · PyTorch · YOLO · ONNX</p>
+            <h3>Drone detection and tracking</h3>
+            <p class="project-lead">Spotting a small drone against sky, branches and wires, and keeping its ID
+              through occlusions.</p>
+          </header>
+          <dl class="stats">
+            <div><dt>trackers benchmarked</dt><dd>19</dd></div>
+            <div><dt>best AUC, SUTrack-B</dt><dd>0.725</dd></div>
+            <div><dt>FPS in this clip</dt><dd>~50</dd></div>
+          </dl>
+          <ul class="ticks">
+            <li>A YOLO detector starts each track; deep single-object trackers follow the drone.</li>
+            <li>Re-identification after occlusion keeps the same ID and ignores birds.</li>
+            <li>Transformer, Siamese and correlation-filter trackers against SORT, DeepSORT and ByteTrack.</li>
+          </ul>
           <p><a class="btn small" href="https://github.com/odarochko/uav_tracker">Code on GitHub</a></p>
-        </header>
-        <div class="feature upright-media">
-          <div class="feature-text">
-            <ul class="ticks">
-              <li>Vision-transformer trackers (SUTrack, MCITrack, FocusTrack, ORTrack), Siamese trackers,
-                correlation filters, and SORT, DeepSORT and ByteTrack, compared side by side.</li>
-              <li>Re-identification after occlusion: a new detection must match the tracker’s template of the
-                drone on 5 frames in a row before the track resumes with the same ID, so birds and false alarms
-                are ignored.</li>
-              <li>Scored on AUC, precision, MOTA, F1 and FPS. Most accurate: SUTrack-B (AUC 0.725). Best MOTA
-                and F1: FocusTrack.</li>
-            </ul>
-          </div>
-          <figure class="media upright">
+        </div>
+        <figure class="media upright">
             <video class="autoplay" muted loop playsinline preload="none" poster="assets/media/drone-tracking.jpg"
                    width="500" height="874"
                    aria-label="A small quadcopter against a grey sky, behind bare birch branches and power lines, with a tracking box labelled quadcopter following it">
               <source src="assets/media/drone-tracking.mp4" type="video/mp4">
             </video>
-            <figcaption>A quadcopter tracked through branches and power lines at about 50 FPS.
+            <figcaption>A quadcopter tracked through branches and power lines.
               <a class="gif" href="assets/gif/drone-tracking.gif">GIF</a></figcaption>
           </figure>
-        </div>
       </article>
 
       <!-- SEMFIRE -->
@@ -171,9 +181,8 @@
         <header class="project-head">
           <p class="eyebrow">Ingeniarius · SEMFIRE · Ranger robot</p>
           <h3>Forestry robot: finding dry vegetation</h3>
-          <p class="project-lead">The Ranger is a tracked Bobcat made autonomous for SEMFIRE, a project to
-            prevent wildfires by clearing forest fuel. I worked on semantic segmentation of camera images to find
-            dry vegetation, and on the robot’s navigation and localization.</p>
+          <p class="project-lead">The Ranger, a tracked Bobcat made autonomous to clear forest fuel and prevent
+            wildfires. I worked on segmenting dry vegetation, and on navigation and localization.</p>
         </header>
         <div class="gallery three">
           <figure class="media">
@@ -195,47 +204,44 @@
         <div class="two-col">
           <div>
             <h4>Perception</h4>
-            <p>Two 3D lidars, an Intel RealSense RGB-D camera, an IMU and RTK-GPS. Segmented camera images
-              mark the dry vegetation the robot should clear.</p>
+            <p>Two 3D lidars, an Intel RealSense RGB-D camera, an IMU and RTK-GPS. Segmentation marks the
+              vegetation to clear.</p>
           </div>
           <div>
             <h4>Localization</h4>
-            <p>A local Graph-SLAM fuses lidar, visual and inertial odometry, and a global EKF corrects it
-              with RTK-GPS for a full 6D pose on rough ground. The map is a 3D OctoMap.</p>
+            <p>Graph-SLAM over lidar, visual and inertial odometry, corrected by RTK-GPS in a global EKF:
+              a full 6D pose on rough ground.</p>
           </div>
         </div>
         <p class="credit">Images: SEMFIRE project.</p>
       </article>
 
       <!-- ardupilot_visual_odom -->
-      <article class="project" id="drone-vo">
-        <header class="project-head">
-          <p class="eyebrow">Computer vision · ArduPilot · ROS 2 · OpenCV</p>
-          <h3>Visual odometry for drones</h3>
-          <p class="project-lead">A ROS 2 node that estimates a drone’s motion from a downward-looking camera
-            alone, the estimate a drone needs when GPS is unavailable. Tested with ArduCopter SITL flying an Iris
-            quadcopter over real aerial imagery in Gazebo.</p>
+      <article class="project project-split media-left" id="drone-vo">
+        <div class="split-text">
+          <header class="project-head">
+            <p class="eyebrow">Computer vision · ArduPilot · ROS 2 · OpenCV</p>
+            <h3>Visual odometry for drones</h3>
+            <p class="project-lead">Estimating a drone’s motion from a downward camera alone, for flight without
+              GPS. ArduCopter SITL flies an Iris quadcopter over real aerial imagery in Gazebo.</p>
+          </header>
+          <ul class="ticks">
+            <li>Lucas–Kanade optical flow on image corners.</li>
+            <li>RANSAC motion fit; outliers in red.</li>
+            <li>Metric scale from altitude.</li>
+            <li>One command: SITL, MAVProxy, Gazebo and RViz in Docker.</li>
+          </ul>
           <p><a class="btn small" href="https://github.com/odarochko/ardupilot_visual_odom">Code on GitHub</a></p>
-        </header>
-        <div class="feature wide-media">
-          <figure class="media">
-            <video class="autoplay" muted loop playsinline preload="none" poster="assets/media/drone-vo.jpg"
-                   aria-label="Gazebo on the left following the quadcopter low over forest and fields; RViz on the right with the downward camera image, the tracked corners drawn in green and red, and an orange estimated trajectory">
-              <source src="assets/media/drone-vo.mp4" type="video/mp4">
-            </video>
-            <figcaption>Left: Gazebo. Right: RViz with the downward camera, the tracked corners (inliers green,
-              outliers red) and the estimated track (orange).
-              <a class="gif" href="assets/gif/drone-vo.gif">GIF</a></figcaption>
-          </figure>
-          <div class="feature-text">
-            <ul class="ticks">
-              <li>Corners tracked frame to frame with pyramidal Lucas–Kanade optical flow.</li>
-              <li>Rotation and translation fitted with RANSAC, which rejects the outliers (red in the video).</li>
-              <li>Metric scale from altitude: the flight controller’s estimate or ground truth.</li>
-              <li>One command starts SITL, MAVProxy, Gazebo and RViz in Docker.</li>
-            </ul>
-          </div>
         </div>
+        <figure class="media">
+          <video class="autoplay" muted loop playsinline preload="none" poster="assets/media/drone-vo.jpg"
+                 aria-label="Gazebo on the left following the quadcopter low over forest and fields; RViz on the right with the downward camera image, the tracked corners drawn in green and red, and an orange estimated trajectory">
+            <source src="assets/media/drone-vo.mp4" type="video/mp4">
+          </video>
+          <figcaption>Left: Gazebo. Right: RViz with the downward camera, the tracked corners (inliers green,
+            outliers red) and the estimated track (orange).
+            <a class="gif" href="assets/gif/drone-vo.gif">GIF</a></figcaption>
+        </figure>
       </article>
 
       <!-- ros2_general -->
@@ -243,20 +249,17 @@
         <header class="project-head">
           <p class="eyebrow">ROS 2 Jazzy · Gazebo Harmonic · Nav2 · Docker</p>
           <h3>Robot world: localization, SLAM and navigation in ROS 2</h3>
-          <p class="project-lead">A reproducible ROS 2 stack in Docker: four robots in four realistic Gazebo
-            worlds, eight localization pipelines scored against ground truth, lidar and visual SLAM, and
-            autonomous navigation with Nav2.</p>
+          <p class="project-lead">A reproducible ROS 2 stack in Docker: four robots, four realistic Gazebo
+            worlds, eight localization pipelines, SLAM and Nav2 navigation.</p>
           <p><a class="btn small" href="https://github.com/odarochko/ros2_general">Code on GitHub</a></p>
         </header>
 
         <div class="feature">
           <div class="feature-text">
             <h4><span class="num">1</span>Worlds and robots</h4>
-            <p>Realistic worlds built from Gazebo Fuel models: a warehouse, a pine and oak forest, an
-              open-plan office and a small town. Each runs in real time; where a model lacked collisions or
-              textures in Gazebo Harmonic, the build script adds them.</p>
-            <p>Four robots, from a TurtleBot3 to a 2 m custom UGV, share one sensor kit: an RGB-D camera,
-              a 360° lidar and an IMU. One command picks both: <code>./sim.sh husky forest</code>.</p>
+            <p>Warehouse, forest, office and town, built from Gazebo Fuel models and running in real time.
+              Four robots share one sensor kit: RGB-D camera, 360° lidar and IMU.</p>
+            <p><code>./sim.sh husky forest</code></p>
           </div>
           <figure class="media">
             <img src="assets/img/robots-lineup.jpg" width="1440" height="810" loading="lazy"
@@ -289,15 +292,12 @@
           </figure>
         </div>
 
-        <div class="feature reverse">
+        <div class="feature-row">
           <div class="feature-text">
             <h4><span class="num">2</span>What the robot sees</h4>
-            <p>Colour and depth exactly as the odometry and SLAM nodes receive them. Depth runs from
-              red (near) to dark blue (8 m).</p>
-            <p>Top: driving between pallets and racks in the warehouse. Bottom: a follow camera in the
-              forest.</p>
+            <p>Colour and depth exactly as the SLAM nodes receive them. Red is near, dark blue is 8 m.</p>
           </div>
-          <div class="stack">
+          <div class="gallery pair">
             <figure class="media">
               <video class="autoplay" muted loop playsinline preload="none" poster="assets/media/rgbd-onboard.jpg"
                      aria-label="The robot's camera view on the left and the matching colour-coded depth image on the right, while driving between pallets of boxes and racks of barrels in the warehouse">
@@ -318,10 +318,8 @@
         <div class="feature">
           <div class="feature-text">
             <h4><span class="num">3</span>Localization, eight ways</h4>
-            <p>Eight EKF pipelines (<code>robot_localization</code>) run side by side, each fusing a different
-              set of sensors: visual odometry from the RGB-D camera (RTAB-Map), lidar scan matching (ICP),
-              wheel odometry and the IMU. A scoring node measures each one against Gazebo’s ground truth.
-              These runs use a test hall with random textures, so the camera has features to track.</p>
+            <p>Eight EKF pipelines fuse different sensor sets (camera, lidar, wheels, IMU) and are scored
+              against Gazebo’s ground truth in a textured test hall.</p>
             <ul class="legend" aria-label="Path colours in the RViz video">
               <li><i style="--c:#ffffff"></i>ground truth</li>
               <li><i style="--c:#ffaa00"></i>wheels</li>
@@ -348,9 +346,8 @@
         <figure class="chart-card" id="loc-chart">
           <figcaption>
             <h4 class="chart-title">Position error after a closed 10 m loop</h4>
-            <p class="chart-sub">Mean over four robots (simple_ugv, Husky, Jackal, TurtleBot3), one run each, in cm.
-              Wheel odometry alone drifts about half a metre because it cannot see wheel slip; adding the camera
-              or the lidar brings every pipeline under 10 cm.</p>
+            <p class="chart-sub">Mean over four robots, one run each, in cm. Wheels alone drift about half a metre;
+              adding the camera or the lidar keeps every pipeline under 10 cm.</p>
           </figcaption>
           <div class="chart" role="img" aria-label="Bar chart of mean position error by sensor set: wheels 51 cm; camera plus wheels 8.0; camera 4.5; camera plus lidar plus wheels 4.0; all four 4.0; lidar plus wheels 3.8; camera plus IMU 3.3; lidar 1.3."></div>
           <div class="chart-tip" role="status" aria-live="polite" hidden></div>
@@ -378,12 +375,8 @@
         <div class="feature reverse">
           <div class="feature-text">
             <h4><span class="num">4</span>SLAM</h4>
-            <p><code>slam_toolbox</code> builds an occupancy map from the lidar as the Husky tours the
-              warehouse. When the robot returns to a place it has seen, a loop closure in the pose graph
-              (blue) removes the drift. Racks show up only as posts because the lidar scans below the
-              lowest shelf.</p>
-            <p>RTAB-Map does the same from the RGB-D camera, alone or with the lidar. The saved map goes
-              to Nav2.</p>
+            <p><code>slam_toolbox</code> maps the warehouse from the lidar; loop closures in the pose graph
+              (blue) remove drift. RTAB-Map does the same from the RGB-D camera.</p>
           </div>
           <figure class="media dark-frame">
             <video class="autoplay" muted loop playsinline preload="none" poster="assets/media/rviz-slam.jpg"
@@ -398,12 +391,8 @@
         <div class="feature">
           <div class="feature-text">
             <h4><span class="num">5</span>Autonomous navigation</h4>
-            <p>Nav2 on the saved map: AMCL localizes the robot from the lidar (green particles), the
-              planner draws the global path (red), and the controller follows it around inflated obstacles.
-              Footprint, speeds and inflation are tuned per robot, and navigation also works while SLAM is
-              still mapping.</p>
-            <p>Here the Husky crosses the warehouse to three goals and reaches all three without recovery
-              behaviours.</p>
+            <p>Nav2 on the saved map: AMCL localizes from the lidar (green particles), the planner draws the
+              path (red) and the controller follows it. Three goals across the warehouse, all reached.</p>
           </div>
           <figure class="media dark-frame">
             <video class="autoplay" muted loop playsinline preload="none" poster="assets/media/rviz-nav2.jpg"
@@ -421,9 +410,8 @@
         <header class="project-head">
           <p class="eyebrow">Arduino · Electronics · Laser cutting</p>
           <h3>Teaching robotics</h3>
-          <p class="project-lead">I taught robotics and Arduino to teenagers and designed laser-cut kits for the
-            classes: a colour sorter, a sun-tracking solar panel, and line-following cars for the Boteon
-            Robo-Race track.</p>
+          <p class="project-lead">Robotics and Arduino classes for teenagers, with laser-cut kits I designed:
+            a colour sorter, a sun-tracking solar panel and line-following cars for the Boteon Robo-Race track.</p>
         </header>
         <div class="gallery four">
           <figure class="media tall">
@@ -484,22 +472,21 @@
           <p class="when">Community</p>
           <div>
             <h3>Porto DroneAid</h3>
-            <p>Member of the Porto DroneAid drone community.</p>
+            <p>Member of the Porto drone community.</p>
           </div>
         </li>
         <li>
           <p class="when">Teaching</p>
           <div>
             <h3>Robotics &amp; Arduino teacher</h3>
-            <p>Classes for teenagers, with laser-cut kits I designed: colour sorting, solar tracking, line following.</p>
+            <p>Classes for teenagers, with laser-cut kits I designed.</p>
           </div>
         </li>
         <li class="with-photo">
           <p class="when">2018</p>
           <div>
             <h3>RobotCraft · Coimbra</h3>
-            <p>International robotics programme: built, wired and programmed a mobile robot with Arduino,
-              a Raspberry Pi and ROS, with 2D SLAM from sonars and wheel encoders.</p>
+            <p>Built and programmed a mobile robot with Arduino, a Raspberry Pi and ROS, with 2D SLAM.</p>
           </div>
           <img src="assets/img/robotcraft-2018.jpg" width="668" height="890" loading="lazy"
                alt="Round two-wheeled mobile robot with stacked Arduino boards and colourful wiring">
