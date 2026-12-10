@@ -324,10 +324,13 @@
         </header>
         <div class="feature wide-media">
           <figure class="media">
-            <img src="assets/img/ardupilot-vo.jpg" width="1500" height="852" loading="lazy"
-                 alt="Gazebo on the left showing the quadcopter above aerial terrain; RViz on the right with the camera image, the tracked-feature view and an orange estimated trajectory">
-            <figcaption>Left: Gazebo. Right: RViz with the camera, the tracked corners (inliers green,
-              outliers red) and the estimated track (orange) against ground truth (green).</figcaption>
+            <video class="autoplay" muted loop playsinline preload="none" poster="assets/media/drone-vo.jpg"
+                   aria-label="Gazebo on the left following the quadcopter low over forest and fields; RViz on the right with the downward camera image, the tracked corners drawn in green and red, and an orange estimated trajectory">
+              <source src="assets/media/drone-vo.mp4" type="video/mp4">
+            </video>
+            <figcaption>Left: Gazebo. Right: RViz with the downward camera, the tracked corners (inliers green,
+              outliers red) and the estimated track (orange).
+              <a class="gif" href="assets/gif/drone-vo.gif">GIF</a></figcaption>
           </figure>
           <div class="feature-text">
             <ul class="ticks">
@@ -338,6 +341,39 @@
                 with SITL, MAVProxy, Gazebo and RViz.</li>
             </ul>
           </div>
+        </div>
+      </article>
+
+      <!-- uav_tracker -->
+      <article class="project" id="drone-tracking">
+        <header class="project-head">
+          <p class="eyebrow">Python · OpenCV · YOLO · ONNX</p>
+          <h3>Detecting and tracking drones</h3>
+          <p class="project-lead">A detector finds the drone in video, and a single-object tracker keeps it under one ID
+            as it crosses branches, wires and clouds. The repo runs many trackers on the same video and scores them.</p>
+          <p><a class="btn small" href="https://github.com/odarochko/uav_tracker">Code on GitHub</a></p>
+        </header>
+        <div class="feature upright-media">
+          <div class="feature-text">
+            <ul class="ticks">
+              <li>Deep single-object trackers (SUTrack, MCITrack, FocusTrack, AsymTrack, ORTrack, AVTrack and others),
+                correlation filters, and SORT, DeepSORT and ByteTrack, side by side in one window.</li>
+              <li>A YOLO drone detector starts the track. When the drone is hidden, a detection has to match the
+                tracker’s own template of the drone on 5 frames in a row before the track goes on with the same ID,
+                so birds and false detections are ignored.</li>
+              <li>Scored on success (AUC), precision, MOTA, F1 and speed. In the repo’s benchmark SUTrack-B is the most
+                accurate (AUC 0.725) and FocusTrack has the best MOTA and F1.</li>
+            </ul>
+          </div>
+          <figure class="media upright">
+            <video class="autoplay" muted loop playsinline preload="none" poster="assets/media/drone-tracking.jpg"
+                   width="500" height="896"
+                   aria-label="A small quadcopter against a grey sky, behind bare birch branches and power lines, with a tracking box labelled quadcopter following it">
+              <source src="assets/media/drone-tracking.mp4" type="video/mp4">
+            </video>
+            <figcaption>AVTrack following a quadcopter through branches and power lines at about 50 FPS.
+              <a class="gif" href="assets/gif/drone-tracking.gif">GIF</a></figcaption>
+          </figure>
         </div>
       </article>
 
