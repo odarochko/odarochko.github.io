@@ -79,7 +79,7 @@ p { margin: 0 0 1em; }
 .brand, .topbar nav a { white-space: nowrap; }
 @media (max-width: 760px) {
   .topbar nav { gap: 16px; font-size: .9rem; }
-  .topbar nav a[href="#about"], .topbar nav a[href="#skills"], .topbar nav a[href="#contact"] { display: none; }
+  .topbar nav a[href="#about"], .topbar nav a[href="#skills"], .topbar nav a[href="#publications"], .topbar nav a[href="#contact"] { display: none; }
 }
 
 /* Shared bits */
@@ -101,6 +101,7 @@ p { margin: 0 0 1em; }
 
 .section { padding: clamp(56px, 8vw, 96px) 0; }
 .section.alt { background: var(--bg-alt); }
+.section-intro { font-size: clamp(1.1rem, 1.6vw, 1.22rem); color: var(--text-2); max-width: 40em; margin: -.3rem 0 1.8rem; }
 
 /* Media frames */
 .media { margin: 0; }
@@ -255,6 +256,16 @@ p { margin: 0 0 1em; }
   padding: 7px 10px; border-radius: 8px; max-width: 280px; box-shadow: var(--shadow);
 }
 .table-scroll { overflow-x: auto; margin-top: .8rem; }
+
+/* Publications */
+.pubs { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.pubs li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; }
+.pub-title { font-weight: 680; font-size: 1.12rem; line-height: 1.4; color: var(--text); text-decoration: none; }
+.pub-title:hover { color: var(--accent); text-decoration: underline; }
+.pub-authors { margin: .4rem 0 0; color: var(--text-2); font-size: .95rem; }
+.pub-authors b { color: var(--text); font-weight: 650; }
+.pub-venue { margin: .15rem 0 0; color: var(--accent); font-size: .92rem; font-weight: 600; }
+.pubs-more { margin: 1.2rem 0 0; font-weight: 600; }
 
 /* Timeline */
 .timeline { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }

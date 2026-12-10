@@ -25,6 +25,7 @@
       <a href="#about">About</a>
       <a href="#skills">What I do</a>
       <a href="#projects">Projects</a>
+      <a href="#publications">Publications</a>
       <a href="#path">Experience</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -133,6 +134,7 @@
   <section class="section" id="projects">
     <div class="wrap">
       <h2>Projects</h2>
+      <p class="section-intro">Example projects, some from my work experience.</p>
       <nav class="project-index" aria-label="Project list">
         <a href="#drone-tracking"><img src="assets/media/drone-tracking.jpg" width="500" height="874" alt="" loading="lazy">
           <span class="pi-title">Drone detection &amp; tracking</span><span class="pi-sub">Deep learning</span></a>
@@ -214,38 +216,6 @@
           </div>
         </div>
         <p class="credit">Images: SEMFIRE project.</p>
-      </article>
-
-      <!-- Depth Anything 3 metric depth -->
-      <article class="project" id="depth">
-        <header class="project-head">
-          <p class="eyebrow">Computer vision · Monocular depth · Depth Anything 3</p>
-          <h3>Metric depth from a single camera</h3>
-          <p class="project-lead">Depth Anything 3 estimates distance in metres from one webcam image. Here it
-            measures the notebook in the green box as I bring it closer to the camera.</p>
-        </header>
-        <div class="gallery four">
-          <figure class="media">
-            <img src="assets/img/depth-191cm.jpg" width="606" height="472" loading="lazy"
-                 alt="Webcam view of a living room with bookshelves. Daryna stands far from the camera holding up a dark notebook; a small green box on the notebook and the estimate 1.91 m">
-            <figcaption>Estimate: 1.91 m</figcaption>
-          </figure>
-          <figure class="media">
-            <img src="assets/img/depth-113cm.jpg" width="606" height="472" loading="lazy"
-                 alt="The same room with Daryna closer to the camera, the notebook in front of her face inside a green box; the estimate reads 1.13 m">
-            <figcaption>Estimate: 1.13 m</figcaption>
-          </figure>
-          <figure class="media">
-            <img src="assets/img/depth-92cm.jpg" width="606" height="472" loading="lazy"
-                 alt="Daryna closer still, the notebook inside a larger green box; the estimate reads 0.92 m">
-            <figcaption>Estimate: 0.92 m</figcaption>
-          </figure>
-          <figure class="media">
-            <img src="assets/img/depth-53cm.jpg" width="606" height="472" loading="lazy"
-                 alt="The notebook fills the middle of the frame close to the camera, with a green box on it; the estimate reads 0.53 m">
-            <figcaption>Estimate: 0.53 m</figcaption>
-          </figure>
-        </div>
       </article>
 
       <!-- ardupilot_visual_odom -->
@@ -434,6 +404,38 @@
         </div>
       </article>
 
+      <!-- Depth Anything 3 metric depth -->
+      <article class="project" id="depth">
+        <header class="project-head">
+          <p class="eyebrow">Computer vision · Monocular depth · Depth Anything 3</p>
+          <h3>Metric depth from a single camera</h3>
+          <p class="project-lead">Depth Anything 3 estimates distance in metres from one webcam image. Here it
+            measures the notebook in the green box as I bring it closer to the camera.</p>
+        </header>
+        <div class="gallery four">
+          <figure class="media">
+            <img src="assets/img/depth-191cm.jpg" width="606" height="472" loading="lazy"
+                 alt="Webcam view of a living room with bookshelves. Daryna stands far from the camera holding up a dark notebook; a small green box on the notebook and the estimate 1.91 m">
+            <figcaption>Estimate: 1.91 m</figcaption>
+          </figure>
+          <figure class="media">
+            <img src="assets/img/depth-113cm.jpg" width="606" height="472" loading="lazy"
+                 alt="The same room with Daryna closer to the camera, the notebook in front of her face inside a green box; the estimate reads 1.13 m">
+            <figcaption>Estimate: 1.13 m</figcaption>
+          </figure>
+          <figure class="media">
+            <img src="assets/img/depth-92cm.jpg" width="606" height="472" loading="lazy"
+                 alt="Daryna closer still, the notebook inside a larger green box; the estimate reads 0.92 m">
+            <figcaption>Estimate: 0.92 m</figcaption>
+          </figure>
+          <figure class="media">
+            <img src="assets/img/depth-53cm.jpg" width="606" height="472" loading="lazy"
+                 alt="The notebook fills the middle of the frame close to the camera, with a green box on it; the estimate reads 0.53 m">
+            <figcaption>Estimate: 0.53 m</figcaption>
+          </figure>
+        </div>
+      </article>
+
       <!-- Teaching -->
       <article class="project" id="teaching">
         <header class="project-head">
@@ -470,8 +472,34 @@
     </div>
   </section>
 
+  <!-- Publications -->
+  <section class="section alt" id="publications">
+    <div class="wrap">
+      <p class="eyebrow">Vortex CoLab · V2X · Co-simulation</p>
+      <h2>Publications</h2>
+      <ol class="pubs">
+        <li>
+          <a class="pub-title" href="https://doi.org/10.1109/VNC61989.2024.10575990">A Co-Simulation Platform for V2X-Based Cooperative Driving Automation Systems</a>
+          <p class="pub-authors">M. Jooriah, <b>D. Datsenko</b>, J. Almeida, A. Sousa, J. Silva, J. Ferreira</p>
+          <p class="pub-venue">IEEE Vehicular Networking Conference (VNC) 2024</p>
+        </li>
+        <li>
+          <a class="pub-title" href="https://doi.org/10.1109/VNC61989.2024.10575963">Demo: Hardware-in-the-Loop Testing in V2X Simulation Environment</a>
+          <p class="pub-authors">M. Jooriah, <b>D. Datsenko</b>, J. Almeida, A. Sousa, J. Silva, J. Ferreira</p>
+          <p class="pub-venue">IEEE Vehicular Networking Conference (VNC) 2024</p>
+        </li>
+        <li>
+          <a class="pub-title" href="https://doi.org/10.1109/COMSNETS59351.2024.10427233">STRIVE: A Co-Simulation-Based Testing Platform Enhanced with Runtime Monitors</a>
+          <p class="pub-authors">P. Paatil, <b>D. Datsenko</b>, M. Cardoso, A. Sousa, A. Pedro</p>
+          <p class="pub-venue">International Conference on Communication Systems &amp; Networks (COMSNETS) 2024</p>
+        </li>
+      </ol>
+      <p class="pubs-more"><a href="https://www.researchgate.net/profile/Daryna-Datsenko/research">All on ResearchGate →</a></p>
+    </div>
+  </section>
+
   <!-- Experience -->
-  <section class="section alt" id="path">
+  <section class="section" id="path">
     <div class="wrap">
       <h2>Experience &amp; education</h2>
       <ol class="timeline">
@@ -488,6 +516,14 @@
             <h3>MSc in Artificial Intelligence · ISEP, Polytechnic of Porto</h3>
             <p>Thesis: <a href="https://recipp.ipp.pt/entities/publication/42895370-848c-4e45-9914-48a905743a71">Deep learning for monocular visual odometry: from sequential pose
               regression to self-attention learning</a>.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Research</p>
+          <div>
+            <h3>Vortex CoLab</h3>
+            <p>Co-authored three conference papers on V2X co-simulation and testing platforms for
+              cooperative driving.</p>
           </div>
         </li>
         <li>
@@ -525,7 +561,7 @@
   </section>
 
   <!-- Contact -->
-  <section class="section" id="contact">
+  <section class="section alt" id="contact">
     <div class="wrap contact">
       <h2>Get in touch</h2>
       <p>For computer vision, deep learning or robotics work, write to me or find me on LinkedIn and GitHub.</p>
