@@ -104,8 +104,8 @@ docker exec website_capture bash -c "source /opt/ros/jazzy/setup.bash && cd /too
 tools/rviz_rec.sh stop
 ```
 
-The hero is the four `hero_*` shots, 95 frames each at 18 fps, joined with 0.6 s cross-fades
-(`xfade=transition=fade`). Frames become clips with ffmpeg (`-framerate 18 -i out/hero/%05d.png ... -crf 29`), RViz
+The hero is the four `hero_*` shots at 18 fps in the order forest, depot, office, city, joined
+with 0.6 s cross-fades (`xfade=transition=fade`). Frames become clips with ffmpeg (`-framerate 18 -i out/hero/%05d.png ... -crf 29`), RViz
 recordings are cropped to the 3D view and sped up 4–5× (`crop=...,setpts=PTS/5`), and GIFs use
 a two-pass palette (`palettegen` / `paletteuse`).
 

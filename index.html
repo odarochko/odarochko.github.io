@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Daryna Datsenko · Computer Vision, Deep Learning &amp; Robotics</title>
-  <meta name="description" content="Daryna Datsenko: computer vision and deep learning for robots and drones. Detection, tracking, segmentation, visual odometry, SLAM and navigation with PyTorch, OpenCV and ROS 2.">
+  <meta name="description" content="Daryna Datsenko, computer vision engineer working on robot perception and autonomy: detection and segmentation models, state estimation, SLAM and navigation for ground robots and drones.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Daryna Datsenko · Computer Vision, Deep Learning & Robotics">
-  <meta property="og:description" content="Computer vision and deep learning for robots and drones: detection, tracking, segmentation, localization and navigation.">
+  <meta property="og:description" content="Computer vision engineer working on robot perception and autonomy for ground robots and drones.">
   <meta property="og:url" content="https://odarochko.github.io/">
   <meta property="og:image" content="https://odarochko.github.io/assets/img/robots-lineup.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -39,9 +39,8 @@
       <div class="hero-text">
         <p class="eyebrow">Computer vision · Deep learning · Robotics</p>
         <h1>Daryna Datsenko</h1>
-        <p class="lead">Computer vision and robotics engineer with an MSc in Artificial Intelligence.
-          I build deep-learning perception for robots and drones (detection, tracking, segmentation) and the
-          localization, mapping and navigation that let them act on what they see.</p>
+        <p class="lead">Computer vision engineer with an MSc in Artificial Intelligence, building perception
+          and autonomy for ground robots and drones: from training data and models to SLAM and navigation.</p>
         <ul class="chips" aria-label="Core tools">
           <li>PyTorch</li><li>OpenCV</li><li>YOLO</li><li>ROS 2</li><li>SLAM</li><li>Nav2</li><li>Gazebo</li><li>ArduPilot</li><li>PX4</li>
         </ul>
@@ -53,10 +52,10 @@
       </div>
       <figure class="media hero-media">
         <video class="autoplay" muted loop playsinline preload="metadata" poster="assets/media/gazebo-worlds.jpg"
-               aria-label="Gazebo renders of a Husky robot driving in four worlds, one after another: a brick warehouse with racks and pallets, a pine and oak forest, an open-plan office, and a small-town street">
+               aria-label="Gazebo renders of a Husky robot driving in four worlds, one after another: a pine and oak forest, a brick warehouse with racks and pallets, an open-plan office, and a small-town street">
           <source src="assets/media/gazebo-worlds.mp4" type="video/mp4">
         </video>
-        <figcaption>A Husky in the four Gazebo worlds of my ROS 2 robot stack: warehouse, forest, office
+        <figcaption>A Husky in the four Gazebo worlds of my ROS 2 robot stack: forest, warehouse, office
           and town. <a class="gif" href="assets/gif/gazebo-worlds.gif">GIF</a></figcaption>
       </figure>
     </div>
@@ -72,21 +71,17 @@
       </figure>
       <div class="about-text">
         <h2>About</h2>
-        <p>My experience is in computer vision, deep learning and robotics. I hold a Master’s degree in
-          Artificial Intelligence from ISEP, the Polytechnic of Porto, and I work on the part of a robot that turns
-          camera and lidar data into decisions: models that find what matters in an image, and the state
-          estimation and planning that act on it.</p>
-        <p>At Ingeniarius I worked on the Ranger, an autonomous forestry robot in the SEMFIRE project:
-          semantic segmentation to find dry vegetation, and the robot’s navigation and localization.
-          I have also built drone detection and tracking with deep trackers, a single-image detector for
-          oriented boxes and depth, visual odometry for ArduPilot drones, and a full ROS 2 stack for
-          localization, SLAM and navigation.</p>
+        <p>I’m a computer vision engineer working on robot perception and autonomy: detection and
+          segmentation models, state estimation, SLAM and navigation for ground robots and drones.</p>
+        <p>I hold a Master’s degree in Artificial Intelligence from ISEP, the Polytechnic of Porto, with a thesis
+          on <a href="https://recipp.ipp.pt/entities/publication/42895370-848c-4e45-9914-48a905743a71">deep learning for monocular visual odometry</a>. In the SEMFIRE project I worked on the Ranger, an autonomous forestry robot: semantic segmentation to find
+          dry vegetation, and the robot’s navigation and localization.</p>
         <p>I’m part of the Porto DroneAid community, worked on the navigation stack at the UAV Engineering
           Bootcamp 2026 at Kyiv Aviation Institute, and have taught robotics to teenagers.</p>
         <dl class="facts">
           <div><dt>Education</dt><dd>MSc Artificial Intelligence, ISEP Porto</dd></div>
           <div><dt>Focus</dt><dd>Computer vision, deep learning, robotics</dd></div>
-          <div><dt>Platforms</dt><dd>Ground robots, forestry robot, drones</dd></div>
+          <div><dt>Platforms</dt><dd>Ground robots, copters, fixed-wing planes</dd></div>
         </dl>
       </div>
     </div>
@@ -99,34 +94,35 @@
       <div class="cards">
         <article class="card">
           <h3>Computer vision</h3>
-          <p>Object detection, single- and multi-object tracking, semantic segmentation, and visual
-            odometry from optical flow, image features and RGB-D. Classical geometry where it is enough,
-            learned models where it is not.</p>
+          <p>I build perception systems that turn camera data into structured information about a scene:
+            2D and 3D object detection, <a href="https://github.com/odarochko/rotated_bounding_boxes">oriented
+            bounding boxes</a>, semantic segmentation, multi-object tracking and monocular depth estimation.
+            I’ve worked with RGB, stereo and thermal imagery, combined several datasets into a single training
+            set, and generated synthetic training data in Blender when real labelled data was scarce.</p>
         </article>
         <article class="card">
           <h3>Deep learning</h3>
-          <p>Training, evaluating and deploying models in PyTorch: YOLO detectors, transformer and Siamese
-            trackers, and a <a href="https://github.com/odarochko/rotated_bounding_boxes">ResNet-based
-            detector</a> that predicts oriented boxes with metric depth from a single image. ONNX for fast
-            inference.</p>
+          <p>I take models from data to deployment: dataset design and labelling, synthetic data generation,
+            training, evaluation and inference pipelines. I’ve worked with detection architectures such as YOLOX
+            and with deep trackers, and I’ve used reinforcement learning to train drone interception policies in
+            simulation. On the MLOps side, I’ve built training and model management pipelines with Databricks,
+            Delta tables and MLflow.</p>
         </article>
         <article class="card">
           <h3>Robotics</h3>
-          <p>ROS 2 from sensors to motion: EKF sensor fusion, 2D and 3D SLAM (slam_toolbox, RTAB-Map,
-            Graph-SLAM), Nav2 navigation, and Gazebo simulation in Docker to test everything before the
-            real robot.</p>
-        </article>
-        <article class="card">
-          <h3>Drones</h3>
-          <p>ArduPilot and PX4: SITL in Gazebo, MAVLink, flight-controller state estimation, and
-            vision-based navigation for flight without GPS.</p>
+          <p>I work on what lets a robot know where it is and get where it’s going: localization, SLAM, visual
+            odometry, state estimation and navigation. I’ve built full ROS 2 stacks for ground robots, done
+            visual odometry for ArduPilot drones, and tested control and autonomy in simulation with AirSim and
+            ArduPilot SITL. On drones I work with both ArduPilot and PX4. I’m currently building my own
+            autonomous quadcopter with an ArduPilot flight controller, an onboard companion computer and stereo
+            vision for indoor navigation. I’ve worked on ground, aerial and marine platforms.</p>
         </article>
       </div>
       <ul class="chips tools" aria-label="Tools">
-        <li>Python</li><li>PyTorch</li><li>OpenCV</li><li>YOLO</li><li>ONNX</li><li>ROS 2</li>
-        <li>Gazebo</li><li>RViz</li><li>Nav2</li><li>slam_toolbox</li><li>RTAB-Map</li>
-        <li>robot_localization</li><li>ArduPilot</li><li>PX4</li><li>MAVLink</li><li>Docker</li>
-        <li>Linux</li><li>Arduino</li>
+        <li>Python</li><li>PyTorch</li><li>OpenCV</li><li>YOLO</li><li>YOLOX</li><li>ONNX</li>
+        <li>Blender</li><li>MLflow</li><li>Databricks</li><li>ROS 2</li><li>Gazebo</li><li>AirSim</li>
+        <li>RViz</li><li>Nav2</li><li>slam_toolbox</li><li>RTAB-Map</li><li>robot_localization</li>
+        <li>ArduPilot</li><li>PX4</li><li>MAVLink</li><li>Docker</li><li>Linux</li><li>Arduino</li>
       </ul>
     </div>
   </section>
@@ -176,9 +172,8 @@
           <p class="eyebrow">Ingeniarius · SEMFIRE · Ranger robot</p>
           <h3>Forestry robot: finding dry vegetation</h3>
           <p class="project-lead">The Ranger is a tracked Bobcat made autonomous for SEMFIRE, a project to
-            prevent wildfires by clearing forest fuel (Ingeniarius, ISR University of Coimbra, SFera). I worked on
-            semantic segmentation of camera images to find dry vegetation, and on the robot’s navigation and
-            localization.</p>
+            prevent wildfires by clearing forest fuel. I worked on semantic segmentation of camera images to find
+            dry vegetation, and on the robot’s navigation and localization.</p>
         </header>
         <div class="gallery three">
           <figure class="media">
@@ -471,17 +466,18 @@
           </div>
         </li>
         <li>
-          <p class="when">Master’s</p>
+          <p class="when">2025</p>
           <div>
             <h3>MSc in Artificial Intelligence · ISEP, Polytechnic of Porto</h3>
-            <p>Master’s degree in Artificial Intelligence.</p>
+            <p>Thesis: <a href="https://recipp.ipp.pt/entities/publication/42895370-848c-4e45-9914-48a905743a71">Deep learning for monocular visual odometry: from sequential pose
+              regression to self-attention learning</a>.</p>
           </div>
         </li>
         <li>
           <p class="when">Research</p>
           <div>
-            <h3>Ingeniarius · SEMFIRE</h3>
-            <p>Ranger forestry robot: semantic segmentation of dry vegetation, navigation and localization.</p>
+            <h3>SEMFIRE · Ranger forestry robot</h3>
+            <p>Semantic segmentation of dry vegetation, navigation and localization.</p>
           </div>
         </li>
         <li>
