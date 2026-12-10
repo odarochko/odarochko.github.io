@@ -35,8 +35,8 @@ tools/capture/          how the Gazebo and RViz footage was recorded
 
 ## Editing
 
-- **Contact links**: the *Get in touch* section of `index.html` has a commented-out email and
-  LinkedIn button. Fill them in and uncomment.
+- **Contact links**: email, LinkedIn and GitHub are in the *Get in touch* section of `index.html`;
+  GitHub and LinkedIn are also in the hero.
 - **A new project**: copy one `<article class="project">` block. Clips go in `assets/media/` as
   H.264 MP4 with a poster JPG, and play as muted loops while visible
   (`<video class="autoplay" muted loop playsinline preload="none" poster="...">`).
