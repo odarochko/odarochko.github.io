@@ -22,7 +22,6 @@
   <div class="wrap topbar-inner">
     <a class="brand" href="#top">Daryna Datsenko</a>
     <nav aria-label="Sections">
-      <a href="#about">About</a>
       <a href="#skills">What I do</a>
       <a href="#projects">Projects</a>
       <a href="#publications">Publications</a>
@@ -39,11 +38,15 @@
     <div class="wrap hero-grid">
       <div class="hero-text">
         <p class="eyebrow">Computer vision · Deep learning · Robotics</p>
-        <h1>Daryna Datsenko</h1>
-        <p class="lead">I’m a computer vision engineer working on robot perception and autonomy: detection and
-          segmentation models, state estimation, SLAM and navigation for ground robots and drones.</p>
+        <div class="hero-id">
+          <img class="hero-photo" src="assets/img/daryna-droneaid.jpg" width="668" height="890"
+               alt="Daryna holding a quadcopter frame with yellow and blue propellers">
+          <h1>Daryna Datsenko</h1>
+          <p class="lead">I’m a computer vision engineer working on robot perception and autonomy: detection and
+            segmentation models, state estimation, SLAM and navigation for ground robots and drones.</p>
+        </div>
         <ul class="chips" aria-label="Core tools">
-          <li>PyTorch</li><li>OpenCV</li><li>YOLO</li><li>ROS 2</li><li>SLAM</li><li>Nav2</li><li>Gazebo</li><li>ArduPilot</li><li>PX4</li>
+          <li>PyTorch</li><li>OpenCV</li><li>YOLO</li><li>ROS 2</li><li>SLAM</li><li>Nav2</li><li>Gazebo</li><li>AirSim</li><li>ArduPilot</li><li>PX4</li>
         </ul>
         <p class="cta">
           <a class="btn primary" href="#projects">See projects</a>
@@ -53,35 +56,13 @@
       </div>
       <figure class="media hero-media">
         <video class="autoplay" muted loop playsinline preload="metadata" poster="assets/media/gazebo-worlds.jpg"
-               aria-label="Gazebo renders of a Husky robot driving in four worlds, one after another: a pine and oak forest, a brick warehouse with racks and pallets, an open-plan office, and a small-town street">
+               aria-label="Gazebo renders of a Husky robot driving in a pine and oak forest; then, in Project AirSim, a white fixed-wing drone banking over sandy hills with the sea behind; then the Husky again in a brick warehouse with racks and pallets, an open-plan office, and a small-town street">
           <source src="assets/media/gazebo-worlds.mp4" type="video/mp4">
         </video>
         <figcaption>A Husky in the four Gazebo worlds of my ROS 2 robot stack: forest, warehouse, office
-          and town. <a class="gif" href="assets/gif/gazebo-worlds.gif">GIF</a></figcaption>
+          and town. After the forest, a fixed-wing drone flies an ArduPlane mission in Project AirSim.
+          <a class="gif" href="assets/gif/gazebo-worlds.gif">GIF</a></figcaption>
       </figure>
-    </div>
-  </section>
-
-  <!-- About -->
-  <section class="section" id="about">
-    <div class="wrap about-grid">
-      <figure class="portrait">
-        <img src="assets/img/daryna-droneaid.jpg" width="668" height="890" loading="lazy"
-             alt="Daryna holding a quadcopter frame with yellow and blue propellers">
-        <figcaption>With a drone at the Porto DroneAid community.</figcaption>
-      </figure>
-      <div class="about-text">
-        <h2>About</h2>
-        <p class="about-lead">Since 2019 I’ve taken robots from data and simulation to field tests: a forestry robot
-          that clears wildfire fuel, a road rover, and drones with vision-based navigation.</p>
-        <p class="now"><span>Now</span>Building my own autonomous quadcopter: an ArduPilot flight controller, an
-          onboard companion computer and stereo vision for indoor navigation.</p>
-        <dl class="facts">
-          <div><dt>Experience</dt><dd>7+ years in robotics and computer vision</dd></div>
-          <div><dt>Platforms</dt><dd>Ground robots, copters, fixed-wing planes</dd></div>
-          <div><dt>Based in</dt><dd>Porto, Portugal</dd></div>
-        </dl>
-      </div>
     </div>
   </section>
 
@@ -137,12 +118,12 @@
       <nav class="project-index" aria-label="Project list">
         <a href="#drone-tracking"><img src="assets/media/drone-tracking.jpg" width="500" height="874" alt="" loading="lazy">
           <span class="pi-title">Drone detection &amp; tracking</span><span class="pi-sub">Deep learning</span></a>
-        <a href="#semfire"><img src="assets/img/semfire-ranger-field.jpg" width="1184" height="666" alt="" loading="lazy">
-          <span class="pi-title">Forestry robot</span><span class="pi-sub">Segmentation · Localization</span></a>
         <a href="#drone-vo"><img src="assets/img/drone-vo-thumb.jpg" width="960" height="544" alt="" loading="lazy">
           <span class="pi-title">Drone visual odometry</span><span class="pi-sub">Computer vision · ArduPilot</span></a>
         <a href="#robot-world"><img src="assets/img/world-forest.jpg" width="960" height="540" alt="" loading="lazy">
           <span class="pi-title">Robot world in ROS 2</span><span class="pi-sub">SLAM · Navigation</span></a>
+        <a href="#semfire"><img src="assets/img/semfire-ranger-field.jpg" width="1184" height="666" alt="" loading="lazy">
+          <span class="pi-title">Forestry robot</span><span class="pi-sub">Segmentation · Localization</span></a>
       </nav>
 
       <!-- uav_tracker -->
@@ -175,46 +156,6 @@
             <figcaption>A quadcopter tracked through branches and power lines.
               <a class="gif" href="assets/gif/drone-tracking.gif">GIF</a></figcaption>
           </figure>
-      </article>
-
-      <!-- SEMFIRE -->
-      <article class="project" id="semfire">
-        <header class="project-head">
-          <p class="eyebrow">Ingeniarius · SEMFIRE · Ranger robot</p>
-          <h3>Forestry robot: finding dry vegetation</h3>
-          <p class="project-lead">The Ranger, a tracked Bobcat made autonomous to clear forest fuel and prevent
-            wildfires. I worked on segmenting dry vegetation, and on navigation and localization.</p>
-        </header>
-        <div class="gallery three">
-          <figure class="media">
-            <img src="assets/img/semfire-ranger-field.jpg" width="1184" height="666" loading="lazy"
-                 alt="The Ranger, a white and red tracked Bobcat with sensors on top, in a field of tall grass">
-            <figcaption>The Ranger in the field.</figcaption>
-          </figure>
-          <figure class="media">
-            <img src="assets/img/semfire-ranger-3d-map.jpg" width="1500" height="847" loading="lazy"
-                 alt="RViz with a 3D coloured point-cloud map of a forest, the robot model, and camera and thermal image panels">
-            <figcaption>3D map from a field dataset, in RViz.</figcaption>
-          </figure>
-          <figure class="media">
-            <img src="assets/img/semfire-navigation-sim.jpg" width="1252" height="519" loading="lazy"
-                 alt="RViz costmap and navigation view next to a Gazebo simulation of the Ranger in a forest">
-            <figcaption>Navigation in a simulated forest.</figcaption>
-          </figure>
-        </div>
-        <div class="two-col">
-          <div>
-            <h4>Perception</h4>
-            <p>Two 3D lidars, an Intel RealSense RGB-D camera, an IMU and RTK-GPS. Segmentation marks the
-              vegetation to clear.</p>
-          </div>
-          <div>
-            <h4>Localization</h4>
-            <p>Graph-SLAM over lidar, visual and inertial odometry, corrected by RTK-GPS in a global EKF:
-              a full 6D pose on rough ground.</p>
-          </div>
-        </div>
-        <p class="credit">Images: SEMFIRE project.</p>
       </article>
 
       <!-- ardupilot_visual_odom -->
@@ -401,6 +342,46 @@
               <a class="gif" href="assets/gif/rviz-nav2.gif">GIF</a></figcaption>
           </figure>
         </div>
+      </article>
+
+      <!-- SEMFIRE -->
+      <article class="project" id="semfire">
+        <header class="project-head">
+          <p class="eyebrow">Ingeniarius · SEMFIRE · Ranger robot</p>
+          <h3>Forestry robot: finding dry vegetation</h3>
+          <p class="project-lead">The Ranger, a tracked Bobcat made autonomous to clear forest fuel and prevent
+            wildfires. I worked on segmenting dry vegetation, and on navigation and localization.</p>
+        </header>
+        <div class="gallery three">
+          <figure class="media">
+            <img src="assets/img/semfire-ranger-field.jpg" width="1184" height="666" loading="lazy"
+                 alt="The Ranger, a white and red tracked Bobcat with sensors on top, in a field of tall grass">
+            <figcaption>The Ranger in the field.</figcaption>
+          </figure>
+          <figure class="media">
+            <img src="assets/img/semfire-ranger-3d-map.jpg" width="1500" height="847" loading="lazy"
+                 alt="RViz with a 3D coloured point-cloud map of a forest, the robot model, and camera and thermal image panels">
+            <figcaption>3D map from a field dataset, in RViz.</figcaption>
+          </figure>
+          <figure class="media">
+            <img src="assets/img/semfire-navigation-sim.jpg" width="1252" height="519" loading="lazy"
+                 alt="RViz costmap and navigation view next to a Gazebo simulation of the Ranger in a forest">
+            <figcaption>Navigation in a simulated forest.</figcaption>
+          </figure>
+        </div>
+        <div class="two-col">
+          <div>
+            <h4>Perception</h4>
+            <p>Two 3D lidars, an Intel RealSense RGB-D camera, an IMU and RTK-GPS. Segmentation marks the
+              vegetation to clear.</p>
+          </div>
+          <div>
+            <h4>Localization</h4>
+            <p>Graph-SLAM over lidar, visual and inertial odometry, corrected by RTK-GPS in a global EKF:
+              a full 6D pose on rough ground.</p>
+          </div>
+        </div>
+        <p class="credit">Images: SEMFIRE project.</p>
       </article>
 
       <!-- RailWatch -->

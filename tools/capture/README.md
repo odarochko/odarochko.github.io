@@ -12,6 +12,7 @@ The Gazebo and RViz clips in `assets/` were recorded headless from
 | `nav_goals.py` | Sends Nav2 goals one after another (`nav2_simple_commander`). |
 | `nav2_web.rviz` | Nav2's default RViz view, framed on the whole depot (scale 32) and without the right-hand panels. |
 | `slam_web.rviz` | ros2_general's `config/slam.rviz`, framed on the whole depot (scale 30). |
+| `airsim/` | The plane shot in Project AirSim: `run.sh` starts the environment offscreen and ArduPlane like ros2_general's `airsim/fly.sh`, and `capture.py` flies the same mission while saving every chase-camera frame. `sim_config/` is the scene with the chase camera moved closer. |
 
 ## Container
 
@@ -104,8 +105,26 @@ docker exec website_capture bash -c "source /opt/ros/jazzy/setup.bash && cd /too
 tools/rviz_rec.sh stop
 ```
 
-The hero is the four `hero_*` shots at 18 fps in the order forest, depot, office, city, joined
-with 0.6 s cross-fades (`xfade=transition=fade`). Frames become clips with ffmpeg (`-framerate 18 -i out/hero/%05d.png ... -crf 29`), RViz
+## Plane (Project AirSim)
+
+Needs ros2_general's `airsim/` set up (`./setup.sh`), and nothing else using ports 8989/8990 or 5760.
+The chase camera in `airsim/sim_config/` sits 5.5 m behind and 1.3 m above the plane, pitched 8°
+down, with a 75° field of view, and captures every 56 ms of sim time (frames come out 60–64 ms apart).
+Frames are named by sim time in nanoseconds.
+
+```bash
+AIRSIM=/path/to/ros2_general/airsim tools/airsim/run.sh out/plane --seconds 110
+```
+
+The hero uses sim time 57.4–63.5 s (100 frames): the first turn of the circuit, banking over the
+hills with the sea opening up behind. Played at 18 fps, that is about 1.1× real time.
+It was spliced into the earlier four-world hero (whose shot frames were not kept): that video's frames
+1–52 (forest), the plane, then its frames 64–263 (depot onwards), with new cross-fades.
+
+## Assembling
+
+The hero is the four `hero_*` shots and the plane shot at 18 fps, in the order forest, plane, depot,
+office, city, joined with 0.6 s cross-fades (`xfade=transition=fade`). Frames become clips with ffmpeg (`-framerate 18 -i out/hero/%05d.png ... -crf 29`), RViz
 recordings are cropped to the 3D view and sped up 4–5× (`crop=...,setpts=PTS/5`), and GIFs use
 a two-pass palette (`palettegen` / `paletteuse`).
 

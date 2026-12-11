@@ -1,0 +1,375 @@
+// Rascal 110 (JSBSim) flown by ArduPlane SITL through Project AirSim's ardupilot-api controller.
+// From Project AirSim's robot_rascal110_px4_sitl.jsonc (MIT License), with the PX4 controller
+// replaced. ArduPlane drives the actuators in actuator-order from its SERVO1..4 outputs:
+// aileron, elevator, throttle, rudder.
+// The JSBSim model is Rascal110-ArduPlane, which setup.sh makes from the packaged
+// Rascal110-JSBSim with its tailwheel fixed instead of castering.
+{
+  "physics-type": "jsbsim-physics",
+  "jsbsim-model": "Rascal110-ArduPlane",
+  "jsbsim-root-path": "/SimLibs/jsbsim/models/",
+  "jsbsim-aircraft-path": ".",
+  "jsbsim-engine-path": "Rascal110-ArduPlane/Engines",
+  "jsbsim-systems-path": "Rascal110-ArduPlane/Systems",
+  "jsbsim-dt": 0.004,
+  "jsbsim-ground-mode": "constant",
+  "links": [
+    {
+      "name": "Frame",
+      "inertial": {
+        "mass": 1.0,
+        "inertia": {
+          "type": "geometry",
+          "geometry": {
+            "box": {
+              "size": "0.180 0.110 0.040"
+            }
+          }
+        },
+        "aerodynamics": {
+          "drag-coefficient": 0.325,
+          "type": "geometry",
+          "geometry": {
+            "box": {
+              "size": "0.180 0.110 0.040"
+            }
+          }
+        }
+      },
+      "collision": {
+        "enabled": false,
+        "restitution": 0.1,
+        "friction": 0.5
+      }
+    },
+    {
+      "name": "BodyVisual",
+      "inertial": {
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "0 0 0"
+        },
+        "mass": 0.001,
+        "inertia": {
+          "type": "point-mass"
+        }
+      },
+      "visual": {
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy-deg": "0 0 180"
+        },
+        "geometry": {
+          "type": "unreal_mesh",
+          "name": "/Drone/Rascal/Rascal110_body"
+        }
+      }
+    },
+    {
+      "name": "Prop",
+      "inertial": {
+        "origin": {
+          "xyz": "0.253 0.0 -0.01",
+          "rpy": "0 0 0"
+        },
+        "mass": 0.055,
+        "inertia": {
+          "type": "point-mass"
+        },
+        "aerodynamics": {
+          "drag-coefficient": 0.325,
+          "type": "geometry",
+          "geometry": {
+            "cylinder": {
+              "radius": 1,
+              "length": 0.01
+            }
+          }
+        }
+      },
+      "visual": {
+        "origin": {
+          "xyz": "0.95256649 0.0 -0.01904438",
+          "rpy-deg": "0 -90 180"
+        },
+        "geometry": {
+          "type": "unreal_mesh",
+          "name": "/Drone/Rascal/Rascal110_propeller"
+        }
+      }
+    },
+    {
+      "name": "Aileron_L",
+      "inertial": {
+        "origin": {
+          "xyz": "0.0 -1.6 0.0",
+          "rpy": "0 0 0"
+        },
+        "mass": 0.01,
+        "inertia": {
+          "type": "point-mass"
+        }
+      }
+    },
+    {
+      "name": "Aileron_R",
+      "inertial": {
+        "origin": {
+          "xyz": "0.0 1.6 0.0",
+          "rpy": "0 0 0"
+        },
+        "mass": 0.01,
+        "inertia": {
+          "type": "point-mass"
+        }
+      }
+    },
+    {
+      "name": "Elevator",
+      "inertial": {
+        "origin": {
+          "xyz": "-2.1 0.0 0.05",
+          "rpy": "0 0 0"
+        },
+        "mass": 0.01,
+        "inertia": {
+          "type": "point-mass"
+        }
+      }
+    },
+    {
+      "name": "Rudder",
+      "inertial": {
+        "origin": {
+          "xyz": "-2.2 0.0 0.35",
+          "rpy": "0 0 0"
+        },
+        "mass": 0.01,
+        "inertia": {
+          "type": "point-mass"
+        }
+      }
+    }
+  ],
+  "joints": [
+    {
+      "id": "Frame_BodyVisual",
+      "type": "fixed",
+      "parent-link": "Frame",
+      "child-link": "BodyVisual",
+      "axis": "1 0 0"
+    },
+    {
+      "id": "Frame_Prop",
+      "type": "fixed",
+      "parent-link": "Frame",
+      "child-link": "Prop",
+      "axis": "1 0 0"
+    },
+    {
+      "id": "Frame_Aileron_L",
+      "type": "fixed",
+      "parent-link": "Frame",
+      "child-link": "Aileron_L",
+      "axis": "0 1 0"
+    },
+    {
+      "id": "Frame_Aileron_R",
+      "type": "fixed",
+      "parent-link": "Frame",
+      "child-link": "Aileron_R",
+      "axis": "0 1 0"
+    },
+    {
+      "id": "Frame_Elevator",
+      "type": "fixed",
+      "parent-link": "Frame",
+      "child-link": "Elevator",
+      "axis": "0 1 0"
+    },
+    {
+      "id": "Frame_Rudder",
+      "type": "fixed",
+      "parent-link": "Frame",
+      "child-link": "Rudder",
+      "axis": "0 0 1"
+    }
+  ],
+  "controller": {
+    "id": "Rascal_ArduPilot_Controller",
+    "type": "ardupilot-api",
+    "ardupilot-settings": {
+      "local-host-ip": "127.0.0.1",
+      "ardupilot-ip": "127.0.0.1",
+      "ardupilot-udp-port": 9003,
+      "local-host-udp-port": 9002,
+      "actuator-order": [
+        {
+          "id": "Aileron_actuator"
+        },
+        {
+          "id": "Elevator_actuator"
+        },
+        {
+          "id": "Throttle_actuator"
+        },
+        {
+          "id": "Rudder_actuator"
+        }
+      ]
+    }
+  },
+  "actuators": [
+    {
+      "name": "Throttle_actuator",
+      "type": "rotor",
+      "enabled": true,
+      "parent-link": "Frame",
+      "child-link": "Prop",
+      "origin": {
+        "xyz": "0.253 0.0 -0.01",
+        "rpy": "0 0 0"
+      },
+      "rotor-settings": {
+        "turning-direction": "clock-wise",
+        "normal-vector": "1.0 0.0 0.0",
+        "coeff-of-thrust": 0.109919,
+        "coeff-of-torque": 0.040164,
+        "max-rpm": 6396.667,
+        "propeller-diameter": 0.2286,
+        "smoothing-tc": 0.005,
+        "jsbsim-cmd": "fcs/throttle-cmd-norm",
+        "jsbsim-state": "fcs/throttle-cmd-norm"
+      }
+    },
+    {
+      "name": "Aileron_actuator",
+      "type": "lift-drag-control-surface",
+      "enabled": true,
+      "parent-link": "Frame",
+      "child-link": "Aileron_L",
+      "lift-drag-control-surface-settings": {
+        "rotation-rate": 1.0,
+        "smoothing-tc": 0.02,
+        "jsbsim-cmd": "fcs/aileron-cmd-norm",
+        "jsbsim-state": "fcs/left-aileron-pos-rad"
+      }
+    },
+    {
+      "name": "Aileron_actuator",
+      "type": "lift-drag-control-surface",
+      "enabled": true,
+      "parent-link": "Frame",
+      "child-link": "Aileron_R",
+      "lift-drag-control-surface-settings": {
+        "rotation-rate": 1.0,
+        "smoothing-tc": 0.02,
+        "jsbsim-cmd": "fcs/aileron-cmd-norm",
+        "jsbsim-state": "fcs/right-aileron-pos-rad"
+      }
+    },
+    {
+      "name": "Elevator_actuator",
+      "type": "lift-drag-control-surface",
+      "enabled": true,
+      "parent-link": "Frame",
+      "child-link": "Elevator",
+      "lift-drag-control-surface-settings": {
+        "rotation-rate": 1.0,
+        "smoothing-tc": 0.02,
+        "jsbsim-cmd": "fcs/elevator-cmd-norm",
+        "jsbsim-state": "fcs/elevator-pos-rad"
+      }
+    },
+    {
+      "name": "Rudder_actuator",
+      "type": "lift-drag-control-surface",
+      "enabled": true,
+      "parent-link": "Frame",
+      "child-link": "Rudder",
+      "lift-drag-control-surface-settings": {
+        "rotation-rate": 1.0,
+        "smoothing-tc": 0.02,
+        "jsbsim-cmd": "fcs/rudder-cmd-norm",
+        "jsbsim-state": "fcs/rudder-pos-rad"
+      }
+    }
+  ],
+  "sensors": [
+    {
+      "id": "Airspeed",
+      "type": "airspeed",
+      "enabled": true,
+      "parent-link": "Frame",
+      "pressure-factor-sigma": 0.001825,
+      "pressure-factor-tau": 3600,
+      "uncorrelated-noise-sigma": 1.052,
+      "forward-xyz": "1.0 0.0 0.0"
+    },
+    {
+      "id": "Chase",
+      "type": "camera",
+      "enabled": true,
+      "parent-link": "Frame",
+      "capture-interval": 0.056,
+      "capture-settings": [
+        {
+          "image-type": 0,
+          "width": 1280,
+          "height": 720,
+          "fov-degrees": 75,
+          "capture-enabled": true,
+          "streaming-enabled": true,
+          "pixels-as-float": false,
+          "compress": false,
+          "target-gamma": 2.5
+        }
+      ],
+      "gimbal": {
+        "lock-roll": true,
+        "lock-pitch": true,
+        "lock-yaw": false
+      },
+      "origin": {
+        "xyz": "-5.5 0.0 -1.3",
+        "rpy-deg": "0 -8 0"
+      }
+    },
+    {
+      "id": "IMU1",
+      "type": "imu",
+      "enabled": true,
+      "parent-link": "Frame",
+      "accelerometer": {
+        "velocity-random-walk": 0.002353,
+        "tau": 800,
+        "bias-stability": 0.000353,
+        "turn-on-bias": "0 0 0"
+      },
+      "gyroscope": {
+        "angle-random-walk": 8.72644e-05,
+        "tau": 500,
+        "bias-stability": 2.23014e-05,
+        "turn-on-bias": "0 0 0"
+      }
+    },
+    {
+      "id": "GPS",
+      "type": "gps",
+      "enabled": true,
+      "parent-link": "Frame"
+    },
+    {
+      "id": "Barometer",
+      "type": "barometer",
+      "enabled": true,
+      "parent-link": "Frame"
+    },
+    {
+      "id": "Magnetometer",
+      "type": "magnetometer",
+      "enabled": true,
+      "parent-link": "Frame"
+    }
+  ]
+}

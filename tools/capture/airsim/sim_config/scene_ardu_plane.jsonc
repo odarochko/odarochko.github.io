@@ -1,0 +1,39 @@
+// The Rascal 110 standing on the ground, flown by ArduPlane SITL (fly.sh).
+// Coordinates are NED metres from the map's origin; yaw is the takeoff heading.
+// In LandscapeMountains the origin is on a flat valley floor about 900 x 800 m, ringed
+// by hills 50-110 m high: the plane starts at its south-west end facing north, and
+// fly_plane.py's default circuit (500 x 300 m to its right, at 60 m) stays over the floor.
+// home-geo-point is where that origin is on Earth: fly.sh gives ArduPlane the same
+// point as its --home, so both agree on where the plane is.
+{
+  "id": "SceneArduPlane",
+  "actors": [
+    {
+      "type": "robot",
+      "name": "rascal",
+      "origin": {
+        "xyz": "-300 -150 -0.5",
+        "rpy-deg": "0 0 0"
+      },
+      "start-landed": true,
+      "robot-config": "robot_ardu_rascal.jsonc"
+    }
+  ],
+  "clock": {
+    "type": "steppable",
+    "step-ns": 4000000,
+    "real-time-update-rate": 4000000,
+    "pause-on-start": false
+  },
+  "home-geo-point": {
+    "latitude": 47.641468,
+    "longitude": -122.140165,
+    "altitude": 122.0
+  },
+  "segmentation": {
+    "initialize-ids": true,
+    "ignore-existing": false,
+    "use-owner-name": true
+  },
+  "scene-type": "UnrealNative"
+}
