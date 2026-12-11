@@ -117,16 +117,32 @@ p { margin: 0 0 1em; }
 
 /* Hero */
 .hero { padding: clamp(40px, 7vw, 84px) 0 clamp(48px, 7vw, 80px); }
-.hero-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
-@media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } }
-
-/* Photo beside the name; the intro flows around it */
-.hero-id { display: flow-root; }
-.hero-photo {
-  float: left; width: clamp(112px, 13vw, 164px); aspect-ratio: 3 / 4; object-fit: cover;
-  margin: .3rem clamp(16px, 2vw, 24px) .6rem 0; border-radius: var(--radius); box-shadow: var(--shadow);
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: clamp(28px, 4vw, 56px);
+  align-items: center;
 }
-.hero-id h1 { margin-bottom: .35em; }
+.hero-text h1 { font-size: clamp(2.05rem, 4.2vw, 3.6rem); margin-bottom: .4em; }
+.hero-id { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(14px, 2vw, 24px); align-items: center; }
+.hero-photo {
+  width: clamp(78px, 9vw, 120px); aspect-ratio: 3 / 4; object-fit: cover;
+  border-radius: var(--radius); box-shadow: var(--shadow);
+}
+.hero-id .lead { font-size: clamp(1rem, 1.45vw, 1.18rem); margin: 0; }
+.hero-text .cta { margin-bottom: 0; }
+.hero-media {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.hero-media video { border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0; box-shadow: none; }
+.hero-media figcaption {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  margin: 0; padding: 10px 14px;
+}
+.hero-media .gif { flex: none; margin: 0; padding: 7px 9px; }
+@media (max-width: 780px) { .hero-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 480px) { .hero-id { align-items: start; } }
 
 /* Skills */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
