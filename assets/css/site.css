@@ -135,7 +135,6 @@ p { margin: 0 0 1em; }
 .facts div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
 .facts dt { font-size: .76rem; text-transform: uppercase; letter-spacing: .07em; color: var(--text-2); font-weight: 600; }
 .facts dd { margin: 4px 0 0; font-weight: 650; font-size: 1.05rem; line-height: 1.35; }
-.fact-link { display: block; margin-top: 8px; font-size: .88rem; font-weight: 600; }
 @media (max-width: 760px) {
   .about-grid { grid-template-columns: 1fr; }
   .portrait { max-width: 300px; }
