@@ -179,6 +179,7 @@ p { margin: 0 0 1em; }
 .project-split .project-head { margin-bottom: 1.6rem; }
 .project-split .ticks { margin-bottom: 1.4rem; }
 .project-split .ticks li { color: var(--text-2); }
+.ticks strong { color: var(--text); font-weight: 650; }
 @media (max-width: 900px) { .project-split, .project-split.media-left, .project-split.compact { grid-template-columns: 1fr; } .project-split.media-left > .media { order: 0; } }
 
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0 0 1.6rem; }
